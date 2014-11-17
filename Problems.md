@@ -1,5 +1,3 @@
-Mollect - situational guide
-
 # Problems
 
 ## Motivation of professional information suppliers
