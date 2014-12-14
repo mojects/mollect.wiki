@@ -3,5 +3,6 @@ in order to make project internationally supported.
 
 * [[Data structure]]
 * [[User scenarios]]
+ * [[Test scenarios]]
 * [[Problems]]
 * [[Sync]]
